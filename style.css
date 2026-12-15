@@ -1,0 +1,311 @@
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --main: #666666;
+  --dark: #333333;
+  --light: #f2f2f2;
+  --border: #cccccc;
+  --blue: #1976d2;
+  --green: #168447;
+  --red: #d32f2f;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #eeeeee;
+  color: #222222;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+header {
+  background: var(--main);
+  color: white;
+  text-align: center;
+  padding: 15px 8px;
+  font-size: 20px;
+  font-weight: bold;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navigation {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 6px;
+  background: #dddddd;
+}
+
+button {
+  border: none;
+  border-radius: 5px;
+  padding: 11px 8px;
+  background: #555555;
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  min-height: 38px;
+}
+
+button:active {
+  opacity: 0.7;
+  transform: scale(0.98);
+}
+
+.navigation button {
+  background: #777777;
+  min-height: 40px;
+}
+
+main {
+  padding: 10px;
+  max-width: 650px;
+  margin: auto;
+}
+
+section[hidden] {
+  display: none !important;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.top h2 {
+  margin: 0;
+  font-size: 19px;
+}
+
+#total {
+  color: var(--green);
+}
+
+#optionBtn {
+  background: #444444;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: white;
+  color: #222222;
+  font-size: 15px;
+  margin-bottom: 9px;
+  min-height: 40px;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid #999999;
+  border-color: #777777;
+}
+
+#buyScreen > p {
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+#numberRows {
+  background: white;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+.number-row {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid #eeeeee;
+  min-height: 39px;
+}
+
+.number-row:last-child {
+  border-bottom: none;
+}
+
+.row-no {
+  text-align: center;
+  color: #777777;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.entry-input {
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  min-height: 36px;
+  padding: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.entry-input:focus {
+  outline: none;
+  background: #fffde7;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+  margin: 12px 0;
+}
+
+.keypad button {
+  min-height: 48px;
+  font-size: 16px;
+  background: #555555;
+}
+
+.keypad button[data-key="B"] {
+  background: #1976d2;
+}
+
+.keypad button[data-key="S"] {
+  background: #168447;
+}
+
+.keypad button[data-key="4A"] {
+  background: #8e44ad;
+}
+
+.keypad button[data-key="A"] {
+  background: #e67e22;
+}
+
+.keypad button[data-key="C"] {
+  background: #607d8b;
+}
+
+.keypad button[data-key="back"] {
+  background: #d97706;
+}
+
+.keypad button[data-key="del"] {
+  background: #d32f2f;
+}
+
+#saveBtn {
+  background: #168447;
+  font-size: 15px;
+}
+
+h3 {
+  margin-top: 18px;
+  font-size: 16px;
+}
+
+.history-item {
+  background: white;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+  padding: 12px;
+  margin-bottom: 9px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+  font-family: monospace;
+  font-size: 13px;
+}
+
+.panel {
+  background: white;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.panel label {
+  display: block;
+  margin-bottom: 9px;
+}
+
+.panel label input[type="radio"] {
+  width: auto;
+  min-height: auto;
+  margin: 0 5px 0 0;
+}
+
+.submit {
+  display: block;
+  width: 100%;
+  background: #168447;
+  margin: 10px 0;
+  min-height: 45px;
+  font-size: 15px;
+}
+
+#receiptList,
+#receiptPreview,
+#strikeResults,
+#reportOutput {
+  margin-top: 12px;
+}
+
+#receiptList button {
+  margin: 5px 5px 0 0;
+}
+
+#receiptList button:first-of-type {
+  background: #1976d2;
+}
+
+#receiptList button:last-of-type {
+  background: #d32f2f;
+}
+
+#backupBtn {
+  width: 100%;
+  background: #1976d2;
+  margin-top: 12px;
+}
+
+#passwordScreen h2,
+#reportsScreen h2,
+#accountScreen h2 {
+  font-size: 19px;
+  margin-top: 8px;
+}
+
+#accountScreen label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+@media (min-width: 600px) {
+  main {
+    padding: 18px;
+  }
+
+  .navigation {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .keypad button {
+    min-height: 54px;
+  }
+}

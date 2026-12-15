@@ -1,0 +1,21 @@
+
+{
+  "id": "./",
+  "name": "4D Manager",
+  "short_name": "4D Manager",
+  "description": "Personal 4D record manager",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eeeeee",
+  "theme_color": "#777777",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
